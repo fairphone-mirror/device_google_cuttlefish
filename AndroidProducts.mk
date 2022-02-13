@@ -27,10 +27,3 @@ PRODUCT_MAKEFILES := \
 	aosp_cf_x86_go_512_phone:$(LOCAL_DIR)/vsoc_x86/go_512_phone/device.mk \
 	aosp_cf_x86_tv:$(LOCAL_DIR)/vsoc_x86/tv/device.mk
 
-COMMON_LUNCH_CHOICES := \
-	aosp_cf_arm64_auto-userdebug \
-	aosp_cf_arm64_phone-userdebug \
-	aosp_cf_x86_64_phone-userdebug \
-	aosp_cf_x86_auto-userdebug \
-	aosp_cf_x86_phone-userdebug \
-	aosp_cf_x86_tv-userdebug
