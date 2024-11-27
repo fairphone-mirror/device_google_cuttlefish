@@ -561,7 +561,7 @@ android_system_image {
                 "CarrierDefaultApp", // telephony_system
                 "CellBroadcastLegacyApp", // telephony_system
                 "CertInstaller", // handheld_system
-                "charger_res_images", // generic_system
+                //"charger_res_images", // generic_system
                 "com.android.apex.cts.shim.v1_prebuilt", // ok
                 "com.android.cellbroadcast", // telephony_system
                 "com.android.future.usb.accessory", // media_system
